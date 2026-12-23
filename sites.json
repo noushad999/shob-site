@@ -1,0 +1,326 @@
+{
+ "now": "Shaat, sat ronger cha",
+ "big": [
+  {
+   "k": "dum",
+   "n": "Dum, photo-r ta",
+   "l": "Puran Dhakar kacchi. Protita harir 40 ta plate live dekha jay.",
+   "u": "https://dum-kacchi.vercel.app",
+   "t": "Photo",
+   "w": 1100,
+   "h": 578,
+   "no": 106,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "dumhari",
+   "n": "Dum, harir ta",
+   "l": "Koylar upor hari, dhakna khule plate dhora.",
+   "u": "https://dum-hari.vercel.app",
+   "t": "3D",
+   "w": 1100,
+   "h": 619,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "kompoj",
+   "n": "Kompoj",
+   "l": "Nijer nam shishar okkhore boshe, kali pore, kagoje chaap hoy.",
+   "u": "https://kompoj-press.vercel.app",
+   "t": "3D",
+   "w": 1100,
+   "h": 619,
+   "no": 82,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "pani",
+   "n": "Pani koto dur",
+   "l": "Bari te haat dile bole koto ghonta por pani uthbe.",
+   "u": "https://pani-kotodur.vercel.app",
+   "t": "3D",
+   "w": 1100,
+   "h": 619,
+   "no": 152,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "kasha",
+   "n": "Kasha",
+   "l": "Shat ta kashar bati, chuile shur baje.",
+   "u": "https://kasha-bowls.vercel.app",
+   "t": "3D",
+   "w": 1100,
+   "h": 619,
+   "no": 41,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "afal",
+   "n": "Afal",
+   "l": "Haor er jhor ar ekta nouka. Cabin booking asol e kaj kore.",
+   "u": "https://afal-haor.vercel.app",
+   "t": "3D",
+   "w": 1100,
+   "h": 619,
+   "no": 101,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "mihi",
+   "n": "Mihi",
+   "l": "Ekta muslin kapor hawa, angti, nodi ar shishir par hoy.",
+   "u": "https://mihi-muslin.vercel.app",
+   "t": "3D",
+   "w": 1100,
+   "h": 619,
+   "no": 1,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "jhil",
+   "n": "Jhil",
+   "l": "Dhaka-r lake er pashe 23 tola. Shurjo ta ajker asol shurjo, flat hold kora jay.",
+   "u": "https://jhil-tower.vercel.app",
+   "t": "3D",
+   "w": 1100,
+   "h": 619,
+   "no": 107,
+   "at": "2026-12-24 02:32"
+  }
+ ],
+ "small": [
+  {
+   "k": "hijol",
+   "n": "Hijol",
+   "l": "Restaurant",
+   "u": "https://hijol-restaurant.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 315,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "suta-jamdani",
+   "n": "Suta",
+   "l": "Jamdani",
+   "u": "https://suta-jamdani.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "brishti-cafe",
+   "n": "Brishti",
+   "l": "Brishti-r cafe",
+   "u": "https://brishti-cafe.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "nodi-cruise",
+   "n": "Nodi",
+   "l": "Nodi cruise",
+   "u": "https://nodi-cruise.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "saat-rong-cha",
+   "n": "Saat",
+   "l": "Sat ronger cha",
+   "u": "https://saat-rong-cha.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "joma-savings",
+   "n": "Joma",
+   "l": "Taka joma",
+   "u": "https://joma-savings.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "mukta-pearls",
+   "n": "Mukta",
+   "l": "Mukta",
+   "u": "https://mukta-pearls.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "agor-attar",
+   "n": "Agor",
+   "l": "Agor attar",
+   "u": "https://agor-attar.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "rupali-ilish",
+   "n": "Rupali",
+   "l": "Ilish",
+   "u": "https://rupali-ilish.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "mati-pottery",
+   "n": "Mati",
+   "l": "Matir kaj",
+   "u": "https://mati-pottery.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "shonali-jute",
+   "n": "Shonali",
+   "l": "Paat",
+   "u": "https://shonali-jute.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "shokti-solar",
+   "n": "Shokti",
+   "l": "Solar",
+   "u": "https://shokti-solar.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "okkhor-school",
+   "n": "Okkhor",
+   "l": "Bhasha school",
+   "u": "https://okkhor-school.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "jonaki-school",
+   "n": "Jonaki",
+   "l": "Bachchader school",
+   "u": "https://jonaki-school.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "moyra-mishti",
+   "n": "Moyra",
+   "l": "Mishti",
+   "u": "https://moyra-mishti.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "alpona-wedding",
+   "n": "Alpona",
+   "l": "Biyer alpona",
+   "u": "https://alpona-wedding.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "ghuri-courier",
+   "n": "Ghuri",
+   "l": "Ghuri courier",
+   "u": "https://ghuri-courier.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "chup-sundarban",
+   "n": "Chup",
+   "l": "Sundarban",
+   "u": "https://chup-sundarban.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "dhol-festival",
+   "n": "Dhol",
+   "l": "Dhol utshob",
+   "u": "https://dhol-festival.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "cutter-cricket",
+   "n": "Cutter",
+   "l": "Cricket",
+   "u": "https://cutter-cricket.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  },
+  {
+   "k": "tung-tang-churi",
+   "n": "Tung",
+   "l": "Churi",
+   "u": "https://tung-tang-churi.vercel.app",
+   "t": "3D",
+   "w": 560,
+   "h": 350,
+   "no": null,
+   "at": "2026-12-24 02:32"
+  }
+ ]
+}
