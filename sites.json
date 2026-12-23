@@ -2,6 +2,17 @@
  "now": "",
  "big": [
   {
+   "k": "batti",
+   "n": "Batti",
+   "l": "Puro page ta ekta deyal, batti gulo asol alo dey. Tano, dolao, nibhao, alo-r rong bodlao, current bill dekho.",
+   "u": "https://batti-lights.vercel.app",
+   "t": "3D",
+   "w": 1100,
+   "h": 578,
+   "no": 33,
+   "at": "2026-12-24 04:14"
+  },
+  {
    "k": "betar",
    "n": "Betar",
    "l": "Radio. Dial ghorao, panchta station, majhe static. Shob awaz browser nijei banay, kichu record kora na.",
