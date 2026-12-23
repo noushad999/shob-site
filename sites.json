@@ -2,6 +2,17 @@
  "now": "",
  "big": [
   {
+   "k": "betar",
+   "n": "Betar",
+   "l": "Radio. Dial ghorao, panchta station, majhe static. Shob awaz browser nijei banay, kichu record kora na.",
+   "u": "https://betar-radio.vercel.app",
+   "t": "Normal",
+   "w": 1100,
+   "h": 578,
+   "no": 87,
+   "at": "2026-12-24 04:09"
+  },
+  {
    "k": "dub",
    "n": "Dub",
    "l": "Scroll korle panir niche namba. Lal rong age harabe, torch dhorle abar fire ashbe. Upore otha o asol speed e.",
