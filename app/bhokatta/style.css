@@ -21,7 +21,7 @@ svg{display:block;width:24px;height:24px;fill:none;stroke:currentColor;stroke-wi
 .count small{font-size:22px;font-weight:700;opacity:.85;margin-left:3px}
 .count em{display:block;font:600 13px/1.4 hs;font-style:normal;opacity:.92}
 .icon{width:48px;height:48px;display:grid;place-items:center;pointer-events:auto;justify-self:end;margin:-8px -10px 0 0;filter:drop-shadow(0 1px 4px #0006)}
-#shout{position:fixed;left:0;right:0;top:27%;text-align:center;pointer-events:none;font-family:nb;font-weight:900;font-stretch:80%;font-size:clamp(58px,19vw,150px);line-height:1;color:#fff6df;opacity:0;-webkit-text-stroke:0;text-shadow:0 .035em 0 #b30f4b,0 .07em 0 #8c0a3a,0 .1em .28em #3a0220aa}
+#shout{position:fixed;left:0;right:0;top:19%;text-align:center;pointer-events:none;font-family:nb;font-weight:900;font-stretch:80%;font-size:clamp(58px,19vw,150px);line-height:1;color:#fff6df;opacity:0;-webkit-text-stroke:0;text-shadow:0 .035em 0 #b30f4b,0 .07em 0 #8c0a3a,0 .1em .28em #3a0220aa}
 #shout.small{font-size:clamp(30px,9vw,64px);text-shadow:0 .05em 0 #0b2f5c,0 .1em .3em #0008}
 #shout b{display:block;font:600 clamp(16px,4.4vw,22px)/1.5 hs;text-shadow:0 1px 8px #0009;margin-top:.35em}
 #shout.bang{animation:shout 1.5s cubic-bezier(.2,1.2,.3,1) both}
