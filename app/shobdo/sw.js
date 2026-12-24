@@ -1,0 +1,3 @@
+const C='shobdo-911b1e10',F=["./", "index.html", "style.css", "kit.js", "manifest.json", "icon.png", "font/hs4.woff2", "font/hs6.woff2", "font/nb.woff2", "words.js", "game.js", "img/paper.webp", "img/ink.png", "img/case.webp", "img/sort1.webp", "img/sort2.webp", "img/sort3.webp"];
+addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>skipWaiting())));addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C&&x.startsWith('shobdo')).map(x=>caches.delete(x)))).then(()=>clients.claim())));
+addEventListener('fetch',e=>{if(e.request.method==='GET'&&new URL(e.request.url).origin===location.origin)e.respondWith(caches.match(e.request,{ignoreSearch:true}).then(r=>r||fetch(e.request)))});
