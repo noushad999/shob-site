@@ -22,7 +22,7 @@ const drawO=t=>{const d=oc.width/OW,i=Math.min(4,Math.floor(e)),f=ss(.05,.95,e-i
   /* a few of them are just coming on */
   for(const o of FL){all++;const on=free(o.f,o.k)?ss(0,.09,e-1.25-o.at*2.1):0;o.a=on;lit+=on}
   clip(L,1-f);clip(M,L?f:f*base);
-  const half=FL.filter(o=>o.a>.01&&o.a<=.5);if(half.length&&M.ok){for(const o of half){ox.save();ox.beginPath();for(const q of WIN[vn][`${o.f}_${o.k}`]||[])poly(q);ox.clip();ox.globalAlpha=o.a*(L?1:base);ox.drawImage(L&&L.ok&&f<.5?L:M,x,y,w,hh);ox.restore()}}
+  const half=FL.filter(o=>o.a>.01&&o.a<=.5);if(half.length&&M.ok){/* those at about the same brightness go down together: a few drawings, not forty */const src=L&&L.ok&&f<.5?L:M,B=[[],[],[],[],[]];for(const o of half)B[Math.min(4,Math.floor(o.a*10))].push(o);B.forEach((g,n)=>{if(!g.length)return;ox.save();ox.beginPath();let sum=0;for(const o of g){sum+=o.a;for(const q of WIN[vn][`${o.f}_${o.k}`]||[])poly(q)}ox.clip();ox.globalAlpha=sum/g.length*(L?1:base);ox.drawImage(src,x,y,w,hh);ox.restore()})}
   /* and the lake has its share of them */
   const sh=y+hh*WIN[vn].shore,g=lit/Math.max(1,all)*1.0;if(g>.01){ox.save();ox.beginPath();ox.rect(0,sh,OW,OH-sh+2);ox.clip();if(L&&L.ok){ox.globalAlpha=g*(1-f);ox.drawImage(L,x,y,w,hh)}if(M.ok){ox.globalAlpha=g*f;ox.drawImage(M,x,y,w,hh)}ox.restore()}}
  if(hot){ox.globalAlpha=1;ox.lineWidth=2;ox.strokeStyle='#fff3dc';ox.beginPath();for(const q of WIN[vn][`${hot.f}_${hot.k}`]||[])poly(q);ox.stroke()}ox.globalAlpha=1};
