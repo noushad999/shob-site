@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script src="phone.js" data-s="1.7,2,2.6" data-c="#lab"></script>
+<title>নমুনা ডায়াগনস্টিক: টেস্টের দাম, রক্ত আর রিপোর্টের সময়</title>
+<meta name="description" content="টেস্টের নাম লিখলেই দেখবেন কত টাকা, কতটুকু রক্ত আর কখন রিপোর্ট। ফোন করতে হবে না।">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#eef1ed">
+<meta property="og:title" content="নমুনা ডায়াগনস্টিক"><meta property="og:description" content="কত টাকা, কতটুকু রক্ত, কখন রিপোর্ট। টেস্টের নাম লিখলেই তিনটার উত্তর।"><meta property="og:image" content="https://noushad999.github.io/shob-site/nomuna/preview.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M10.500 9h11v14a5.500 5.500 0 01-11 0z' fill='%23fff' stroke='%231a1512' stroke-width='1.400'/%3E%3Cpath d='M11.500 16h9v7a4.500 4.500 0 01-9 0z' fill='%238e0f1a'/%3E%3Cpath d='M9 2.500h14v8H9z' fill='%236f45a0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:opsz,wght@17..18,400..700&display=swap">
+<link rel="stylesheet" href="site.css"></head><body>
+<canvas id="lab" aria-hidden="true"></canvas>
+<main>
+<section id="hero">
+ <header><b id="brand"></b><span id="open"></span></header>
+ <p id="offer" hidden></p>
+ <h1 id="qa"><span class="ln"><span class="q">কত টাকা?</span><span class="a"></span></span><span class="ln"><span class="q">কতটুকু রক্ত?</span><span class="a"></span></span><span class="ln"><span class="q">কখন রিপোর্ট?</span><span class="a"></span></span></h1>
+ <p id="lead" aria-live="polite"></p>
+ <p id="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15a9 9 0 0114-7M18 3v5h-5"/></svg><span></span></p>
+</section>
+<section id="golpo" aria-label="রক্ত কীভাবে আলাদা হয়"><div class="stick">
+ <p id="rpm"><b>০</b><span>বার ঘোরে, মিনিটে</span></p>
+ <p id="say1">সুগার, চর্বি বা কিডনির টেস্টের আগে রক্তকে ঘোরাতে হয়।</p>
+ <p id="say2">দশ মিনিটেই<br>রক্ত আলাদা।</p>
+ <div id="panel"><p class="up">এই হলুদ অংশেই থাকে সুগার, চর্বি, কিডনি, লিভার আর হরমোনের খবর।</p><p class="mid"><span>সাদা কণা আর প্লেটলেট</span></p><p class="dn">লাল কণায় থাকে হিমোগ্লোবিন, রক্তের গ্রুপ আর তিন মাসের সুগারের হিসাব।</p></div>
+</div></section>
+<section id="dam" class="straw"><div class="in">
+ <div class="head"><h2>যেটা লাগবে, ছুঁয়ে দিন</h2><p class="eg"></p>
+  <div id="packs" role="group" aria-label="একসাথে কয়েকটা"></div><p class="fine">এগুলো সাধারণত একসাথে করা হয়। ডাক্তার যা লিখেছেন, সেটাই আগে।</p></div>
+ <ul class="tests" id="t1"></ul></div></section>
+<section id="lal"><div class="in"><div class="head"><h2>এগুলো হয় পুরো রক্তে</h2><p>ঘোরানো লাগে না। লাল কণা, সাদা কণা, প্লেটলেট, সব একসাথে গোনা হয়।</p></div><ul class="tests" id="t2"></ul></div></section>
+<section id="rokto"><div class="in"><h2 id="rh"></h2><p id="rp"></p><div class="rack"><img src="pic/stand_back.webp" alt="" width="1088" height="672"><canvas id="rk" role="img" aria-label="আপনার টেস্টের টিউব"></canvas><img src="pic/stand_front.webp" alt="" width="1088" height="672"></div><ul id="rl"></ul></div></section>
+<section id="ashun"><div class="in"><div><h2 id="ah"></h2><p id="ap"></p></div>
+ <form id="sticker" autocomplete="on" novalidate><p class="top"><b id="sb"></b><svg id="bars" preserveAspectRatio="none" aria-hidden="true"></svg><span id="sn"></span></p>
+  <label class="f"><span>নাম</span><input id="nam" autocomplete="name" maxlength="48" enterkeyhint="done"></label>
+  <p class="f"><span>টেস্ট</span><span class="tl"><b id="tl"></b><button type="button" id="tb"></button></span></p>
+  <div class="sw" role="radiogroup" aria-label="কোথায় রক্ত দেবেন"><button type="button" role="radio" data-v="" aria-checked="true">আমি আসব</button><button type="button" role="radio" data-v="home" aria-checked="false">বাসায় এসে নিন</button></div>
+  <label class="f" id="fa" hidden><span>বাসা</span><input id="addr" autocomplete="street-address" maxlength="90"></label>
+  <ol id="line"></ol>
+  <label class="hr"><span class="vh">কখন রক্ত দেবেন</span><input id="when" type="range" min="0" step="1"></label><div id="days" aria-hidden="true"></div>
+  <button class="go" type="submit"><span id="gol"></span></button><p id="err" role="alert"></p></form>
+ <div id="msg" hidden><p></p><pre></pre></div></div></section>
+</main>
+<footer id="report"><div class="in"><h2>রিপোর্ট আসবে ফোনেই</h2><p id="rsub"></p><div id="paper"></div></div></footer>
+<div id="ask"><button type="button" id="askq" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></svg><span></span></button><button type="button" id="asks" class="pt" hidden></button></div>
+<dialog id="khoj" aria-label="টেস্ট খুঁজুন"><form method="dialog" id="kform"><input id="kq" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" aria-label="টেস্টের নাম" placeholder="সুগার, CBC, ডেঙ্গু"><button aria-label="বন্ধ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></form><ul class="tests" id="kl"></ul><p id="kn"></p><div id="kf"><p id="kt" aria-live="polite"></p><button class="pt full" form="kform" id="kd"></button></div></dialog>
+<script src="lab.js"></script><script src="tube.js"></script><script src="app.js"></script></body></html>
