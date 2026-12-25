@@ -556,6 +556,17 @@
  ],
  "apps": [
   {
+   "k": "golicricket",
+   "n": "Golir Cricket",
+   "l": "Puran Dhakar goli te cricket. Dewaler 1, 2, 4 e maro, janala bhangle out. Ek tip ek haat, roj notun over.",
+   "u": "https://noushad999.github.io/shob-site/app/golicricket/",
+   "t": "App",
+   "w": 1100,
+   "h": 578,
+   "no": null,
+   "at": "2026-12-25 13:05"
+  },
+  {
    "k": "tasbih",
    "n": "Tasbih",
    "l": "Dana tene tene tasbih, namazer shomoy, kibla. Internet ba biggapon chhara.",
