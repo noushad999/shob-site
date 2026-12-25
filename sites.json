@@ -556,6 +556,17 @@
  ],
  "apps": [
   {
+   "k": "tasbih",
+   "n": "Tasbih",
+   "l": "Dana tene tene tasbih, namazer shomoy, kibla. Internet ba biggapon chhara.",
+   "u": "https://noushad999.github.io/shob-site/app/tasbih/",
+   "t": "App",
+   "w": 1100,
+   "h": 578,
+   "no": null,
+   "at": "2026-12-25 12:43"
+  },
+  {
    "k": "rickshaw",
    "n": "Rickshaw",
    "l": "Porte boso, rickshar chhobi ta tane tane aka hote thakuk. Phone dhorle rong shukiye jay.",
