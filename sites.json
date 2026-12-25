@@ -556,6 +556,17 @@
  ],
  "apps": [
   {
+   "k": "rickshaw",
+   "n": "Rickshaw",
+   "l": "Porte boso, rickshar chhobi ta tane tane aka hote thakuk. Phone dhorle rong shukiye jay.",
+   "u": "https://noushad999.github.io/shob-site/app/rickshaw/",
+   "t": "App",
+   "w": 1100,
+   "h": 578,
+   "no": null,
+   "at": "2026-12-25 12:31"
+  },
+  {
    "k": "tinerchal",
    "n": "Tiner Chal",
    "l": "Tiner chale brishti, rater train. Upore tanle brishti bare. Shobdo shunte shunte ghumao, screen bondho thakleo cholbe.",

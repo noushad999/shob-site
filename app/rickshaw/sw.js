@@ -1,0 +1,3 @@
+const C='rickshaw-ea23da03',F=["./", "index.html", "style.css", "kit.js", "manifest.json", "icon.png", "font/hs4.woff2", "font/hs6.woff2", "font/nb.woff2", "art.js", "paint.js", "gloss.js", "app.js", "img/shop.webp", "img/shop_s.webp", "img/brush.webp", "img/primer.webp"];
+addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>skipWaiting())));addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C&&x.startsWith('rickshaw')).map(x=>caches.delete(x)))).then(()=>clients.claim())));
+addEventListener('fetch',e=>{if(e.request.method==='GET'&&new URL(e.request.url).origin===location.origin)e.respondWith(caches.match(e.request,{ignoreSearch:true}).then(r=>r||fetch(e.request)))});
