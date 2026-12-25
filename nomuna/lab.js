@@ -39,7 +39,7 @@ often:'cbc fbs creat hba1c lipid tsh alt ns1',
 (()=>{const BN='০১২৩৪৫৬৭৮৯',bn=x=>String(x).replace(/\d/g,d=>BN[d]),T={};LAB.bn=bn;LAB.tk=n=>'৳'+bn(n.toLocaleString('en-IN'));
 LAB.tests=LAB.tests.map(([k,n,e,tube,tk,h,fast,line,also])=>T[k]={k,n,e,tube,tk,h,fast,line,also,red:tube==='beguni'||tube==='kalo'});LAB.by=T;LAB.packs=LAB.packs.map(([n,k])=>({n,k:k.split(' ')}));LAB.often=LAB.often.split(' ');
 const H=36e5,part=h=>h<4?'রাত':h<6?'ভোর':h<12?'সকাল':h<15?'দুপুর':h<18?'বিকেল':h<20?'সন্ধ্যা':'রাত',DAY=['রবিবার','সোমবার','মঙ্গলবার','বুধবার','বৃহস্পতিবার','শুক্রবার','শনিবার'],zero=d=>{d=new Date(d);d.setHours(0,0,0,0);return d};
-LAB.hour=h=>`${part(h)} ${bn(h%12||12)}টা`;LAB.day=(d,now)=>{const n=Math.round((zero(d)-zero(now))/864e5);return n===0?'আজ':n===1?'কাল':DAY[new Date(d).getDay()]};LAB.when=(d,now)=>LAB.day(d,now)+' '+LAB.hour(d.getHours());
+LAB.hour=h=>`${part(h)} ${bn(h%12||12)}টা`;LAB.day=(d,now)=>{const n=Math.round((zero(d)-zero(now))/864e5);return n===0?'আজ':n===1?'কাল':n===-1?'গতকাল':DAY[new Date(d).getDay()]};LAB.when=(d,now)=>LAB.day(d,now)+' '+LAB.hour(d.getHours());
 LAB.isOpen=now=>now.getHours()>=LAB.from&&now.getHours()<LAB.to;
 /** The hours one could come: the next five days; mornings only when the stomach must be empty, or when someone goes to the house.
     This morning counts too: whoever has not eaten since last night can come now. */
@@ -53,6 +53,7 @@ LAB.find=q=>{const w=q.trim().toLowerCase().split(/\s+/).filter(Boolean);if(!w.l
 /** Code 128, set B: the bars every laboratory scanner reads. Gives the widths, bar first. */
 const C128='212222222122222221121223121322131222122213122312132212221213221312231212112232122132122231113222123122123221223211221132221231213212223112312131311222321122321221312212322112322211212123212321232121111323131123131321112313132113132311211313231113231311112133112331132131113123113321133121313121211331231131213113213311213131311123311321331121312113312311332111314111221411431111111224111422121124121421141122141221112214112412122114122411142112142211241211221114413111241112134111111242121142121241114212124112124211411212421112421211212141214121412121111143111341131141114113114311411113411311113141114131311141411131211412211214211232'.match(/\d{6}/g).concat('2331112');
 LAB.bars=s=>{const v=[104,...[...s].map(c=>c.charCodeAt(0)-32)];v.push(v.reduce((a,x,i)=>a+x*(i||1),0)%103,106);return v.map(x=>C128[x]).join('')};
-if(typeof location!=='undefined')try{const n=new URLSearchParams(location.search).get('n');if(n){LAB.name=n.slice(0,48);LAB.offer=true}}catch(e){}
+// a named page is an offer: nothing on it may pass for that centre's own hours or address
+if(typeof location!=='undefined')try{const q=new URLSearchParams(location.search),b=q.get('b'),n=b?new TextDecoder().decode(Uint8Array.from(atob(b.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))):q.get('n');/* b: a Bangla name, packed small enough for a message */if(n){LAB.name=n.slice(0,48);LAB.where='';LAB.offer=true}}catch(e){}
 })();
 if(typeof module!=='undefined')module.exports=LAB;
