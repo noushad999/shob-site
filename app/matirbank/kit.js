@@ -7,6 +7,7 @@ const rng=s=>{let a=s>>>0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1
 const day=(d=new Date())=>Math.floor((d-d.getTimezoneOffset()*6e4)/864e5);          // whole days, by the phone's own clock
 const bn=n=>String(n).replace(/\d/g,c=>'০১২৩৪৫৬৭৮৯'[c]);
 let lang=get('lang','bn');const L=(b,e)=>lang==='bn'?b:e,num=n=>lang==='bn'?bn(n):String(n);
+const poss=n=>{n=String(n).trim();const c=n.slice(-1);return/[া-ৌ]/.test(c)||/[অআঈঊঋএঐওঔ]/.test(c)?n+'র':/[ইউ]/.test(c)?n+'য়ের':n+'ের'};      // whose: মিঠুর, পলাশের, ভাইয়ের
 const MON=['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টেম্বর','অক্টোবর','নভেম্বর','ডিসেম্বর'],ME='January February March April May June July August September October November December'.split(' ');
 const date=(d=new Date())=>num(d.getDate())+' '+(lang==='bn'?MON:ME)[d.getMonth()];
 let quiet=get('quiet',false),still=get('still',false);
@@ -34,6 +35,6 @@ const snd={
 const mute=v=>{quiet=v;set('quiet',v);if(out)out.gain.value=v?0:.9},hush=v=>{still=v;set('still',v)};
 addEventListener('pointerdown',()=>audio(),{capture:true});
 document.addEventListener('contextmenu',e=>e.preventDefault());
-return{get,set,rng,day,bn,num,L,date,buzz,streak,share,snd,mute,hush,get lang(){return lang},set lang(v){lang=v;set('lang',v)},get quiet(){return quiet},get still(){return still},phone:P,
+return{get,set,rng,day,bn,num,L,date,poss,buzz,streak,share,snd,mute,hush,get lang(){return lang},set lang(v){lang=v;set('lang',v)},get quiet(){return quiet},get still(){return still},phone:P,
  save:(id,at,every,t,b)=>P&&P.remind(id,at,every,t,b),
  get apk(){return P?'':`<a href="../${K}.apk" download><span>${L('অ্যান্ড্রয়েড অ্যাপ নামাও','Get the Android app')}</span><em>APK</em></a>`}}})();
